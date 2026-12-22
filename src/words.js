@@ -2,7 +2,7 @@
 window.ClearProfileWords = {
 en: {
   title: 'Clear Profile: one profile for every AI you use | Answer 42',
-  tools: 'Tools', home: 'Home', business: 'Business', marine: 'Marine', study: 'Study', contact: 'Get in touch', by: 'by Answer 42',
+  tools: 'Tools', home: 'Home', business: 'Business', marine: 'Marine', family: 'Family', study: 'Study', contact: 'Get in touch', by: 'by Answer 42',
   h1: 'Tell every AI how you like to work',
   lede: 'Say what you do or answer about 15 short questions, and get ready-made instruction files for Claude, ChatGPT, Codex and Gemini. Free, no account, and nothing leaves your browser.',
   start: 'Answer the questions', cont: 'Continue', bring: 'Open or paste a file...',
@@ -130,7 +130,7 @@ en: {
 },
 bg: {
   title: 'Clear Profile: един профил за всеки AI, който ползвате | Answer 42',
-  tools: 'Инструменти', home: 'Начало', business: 'Бизнес', marine: 'Море', study: 'Обучение', contact: 'Пишете ни', by: 'от Answer 42',
+  tools: 'Инструменти', home: 'Начало', business: 'Бизнес', marine: 'Море', family: 'Семейство', study: 'Обучение', contact: 'Пишете ни', by: 'от Answer 42',
   h1: 'Кажете на всеки AI как обичате да работите',
   lede: 'Кажете какво работите или отговорете на около 15 кратки въпроса и получете готови файлове с инструкции за Claude, ChatGPT, Codex и Gemini. Безплатно, без регистрация и нищо не излиза от браузъра ви.',
   start: 'Към въпросите', cont: 'Продължете', bring: 'Отворете или поставете файл...',

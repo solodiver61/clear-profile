@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1b (22/12/2026)
+- "Family" in the top menu, between Marine and Study.
+
 ## v1.1a (22/12/2026)
 - The source code is public. "How your privacy works" links to it.
 
